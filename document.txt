@@ -1,0 +1,2 @@
+when u start an vite app it usually starts in strict mode. strict mode caches bugs in development which may go unnoticed in production .
+for eg: it may run some of ur functions twice. 
